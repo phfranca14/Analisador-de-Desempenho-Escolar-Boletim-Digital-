@@ -83,8 +83,8 @@ def excluir_aluno():
 def cadastrar_nota():
     try:
         valor = float(input('\nDigite a nota: '))
-        if valor < 0:
-            print('[!] Nota nao pode ser negativa.')
+        if valor < 0 or valor > 10:
+            print('[!] Nota inválida. Digite um valor entre 0 e 10')
         else:
             notas.append(valor)
             print('[OK] Nota cadastrada!')
